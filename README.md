@@ -1,5 +1,6 @@
-# Contador-de-clicks
-Aplicación web que sirve para sumar, restar o resetear los clicks que el usuario haga.
+# Blog Personal personality she and my
+
+Nuestros pensamientos, ideas y experiencias. Te lo cuento por que lo vivi, bro.
 
 
 Estructura de las carpetas del proyecto:
